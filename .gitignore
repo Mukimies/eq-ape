@@ -18,6 +18,7 @@ dist/out/
 # Internal working files
 docs/SPEC.md
 docs/.publish-todo.md
+promo/
 
 # Signing material and secrets
 *.p12
