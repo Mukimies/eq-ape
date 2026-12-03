@@ -114,7 +114,7 @@ then exit), `--editor <file>`, `--settings <file>`, `--backup-dir <dir>`, `--ren
 ## Build and run
 
 ```sh
-cd ~/code/standalone-mac-eq/App
+cd App                      # from the repo root
 swift build                 # debug
 swift test                  # 20 tests
 ./bundle.sh                 # release arm64 -> build/EQ Ape.app, ad-hoc signed + verified (never launched)
@@ -207,7 +207,7 @@ test stopped there (no prompt was raised, TCC was not touched).
 
 **Procedure to finish it with the owner present** (one prompt, answered at once):
 
-1. `cd ~/code/standalone-mac-eq/App && BUILD_DIR=build-dev/perm ./bundle.sh` and note the printed designated requirement
+1. From the repo root, `cd App && BUILD_DIR=build-dev/perm ./bundle.sh` and note the printed designated requirement
    and cdhash (it must say `signed: EQ Ape Local Dev`).
 2. Quit the running EQ Ape (menu › Quit EQ Ape). Otherwise the new instance's instance guard keeps its engine off, and
    two taps on the Scarlett would process the audio twice.
@@ -301,7 +301,7 @@ The procedure above was run with `build-dev/perm`. **Pass for audio capture.**
 
 ## First run for the user (checklist)
 
-1. Build: `cd ~/code/standalone-mac-eq/App && ./bundle.sh`. Optionally copy `build/EQ Ape.app` to /Applications.
+1. Build: from the repo root, `cd App && ./bundle.sh`. Optionally copy `build/EQ Ape.app` to /Applications.
 2. So that the two EQs do not stack, **first** stop the CamillaDSP service
    (`launchctl bootout gui/$(id -u)/<label of that service>`) and set the macOS output to **Scarlett Solo USB**.
 3. Launch **EQ Ape.app** while you are at the computer. A slider icon appears in the menu bar.

@@ -422,7 +422,7 @@ audio, `SMAppService`, the first-run window on a really fresh install (it was op
 ## Switching from the running build to the new one
 
 1. Quit the running EQ Ape: menu bar slider icon › Quit EQ Ape. Audio returns to normal playback at once.
-2. Build: `cd ~/code/standalone-mac-eq/App && ./bundle.sh`. This replaces `build/EQ Ape.app`, so only do it after
+2. Build: from the repo root, `cd App && ./bundle.sh`. This replaces `build/EQ Ape.app`, so only do it after
    quitting. Optionally copy the app to /Applications.
 3. Launch `build/EQ Ape.app` while you are at the computer.
 4. The rebuilt binary is a new ad-hoc identity, so macOS may ask for the audio-capture permission (possibly also
