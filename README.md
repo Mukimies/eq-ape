@@ -2,6 +2,13 @@
 
 EQ Ape is a menu bar equalizer for macOS that processes all system audio going to your output device, without installing a virtual audio driver. It reads Equalizer APO-style configuration files, so existing parametric EQ and room-correction text files (including REW exports) can be loaded directly.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/headphone-example-dark.png">
+  <img alt="The EQ Ape editor showing a headphone preset in AutoEq's format: the frequency response graph above a list of filters with sliders" src="docs/screenshots/headphone-example-light.png">
+</picture>
+
+*The editor with an example headphone preset in AutoEq's `ParametricEQ.txt` format. Changes are saved and heard while you drag.*
+
 ## Status
 
 Early beta, built in one evening. What has and has not been checked:
