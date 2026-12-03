@@ -12,8 +12,8 @@ were added when the first release was prepared (2026-11-12) and take precedence 
 - **Name:** EQ Ape. Identifiers without the space: `EQApe`. Bundle `EQ Ape.app`, bundle id placeholder `org.eqape.EQApe`, DMG `EQ-Ape-<version>.dmg`, Homebrew cask token `eq-ape`, repository `github.com/Mukimies/eq-ape`.
 - **Architecture:** Apple Silicon (arm64) only. No universal build.
 - **Distribution:** DMG on GitHub Releases (plus an optional personal Homebrew tap). Not the App Store.
-- **Licence:** Apache-2.0 with the Commons Clause (`/LICENSE`). The project is **source-available**, not open source, and must not be described as open source.
-- **No GPL code may be copied in.** Equalizer APO (GPL-2.0-or-later), BlackHole and CamillaDSP are behavioural references only; see `docs/APO-PARITY.md` for what was consulted.
+- **Licence:** GPL-3.0 (`/LICENSE`) since 2026-12-03; before that Apache-2.0 with the Commons Clause (section 9). The project is free and open-source software.
+- **Code from other projects** only under GPL-3.0-compatible licences, with notices kept (Equalizer APO's GPL-2.0-or-later qualifies); see section 9 and `CONTRIBUTING.md`.
 
 The sections below are background and procedure for carrying these decisions out.
 
@@ -213,7 +213,7 @@ Run the self-signed-certificate test (section 2) before release; if it works, si
 
 ## 6. GitHub
 
-**Repository expectations.** `README.md` (see section 10), `LICENSE` (Apache-2.0 with the Commons Clause, section 9), `docs/`, `EQCore/`,
+**Repository expectations.** `README.md` (see section 10), `LICENSE` (GPL-3.0, section 9), `docs/`, `EQCore/`,
 `App/`, `dist/` (scripts) with the workflow moved to `.github/workflows/release.yml`, `CHANGELOG.md`, `SECURITY.md`
 (how to report), issue templates asking for macOS version, output device, and the TCC state. Enable GitHub Pages
 only if you adopt Sparkle. Releases are created from tags; never commit binaries.
@@ -276,7 +276,7 @@ cask: at least 30 forks, 30 watchers or 75 stars, and for a **self-submission** 
 90 watchers or 225 stars; a repository younger than 30 days is normally ineligible [20]. So: notarized app, repo
 older than 30 days, and the star threshold, then submit with `brew bump-cask-pr`/a PR.
 
-**Does the licence affect eligibility?** Homebrew's published Acceptable Casks page and Package Acceptance Policy (both read on 2026-11-11) state no licence requirement for casks: they do not mention open source, proprietary or source-available licences. Casks are described as distributing "applications and other pre-built files published by the upstream developer". Homebrew can reject a package for "material legal ... risk" in its own words, and I found nothing about how maintainers treat the Commons Clause in practice, so whether a Commons Clause app is accepted is **UNVERIFIED**. Ask in the PR or an issue before investing in the submission. The personal tap below is not affected.
+**Does the licence affect eligibility?** Homebrew's published Acceptable Casks page and Package Acceptance Policy (both read on 2026-11-11) state no licence requirement for casks. Since 2026-12-03 EQ Ape is GPL-3.0, an OSI-approved licence, so the earlier open question about how maintainers treat the Commons Clause no longer applies.
 
 **Personal tap: yes, once the release is published.** The tap repository must be named `homebrew-<name>`: create
 `Mukimies/homebrew-tap` (short name `Mukimies/tap`) with `Casks/eq-ape.rb` (template: `dist/eq-ape.rb`). Per release,
@@ -310,19 +310,20 @@ a security-sensitive app.
 
 ## 9. Licensing
 
-**Decision: Apache-2.0 with the Commons Clause** (`/LICENSE`). Why: the owner wants everyone to be able to use, read,
-modify and share the code, including at work, but does not want others to sell it or a product or service whose value
-derives substantially from it. A standard open-source licence cannot express that; the Commons Clause adds it on top
-of Apache-2.0 (which also gives an explicit patent grant). Consequence: the project is **source-available**, not open
-source (the Commons Clause fails the Open Source Definition), and the documentation must never call it open source.
-This is a description of the choice, not legal advice.
+**Decision (2026-12-03): GPL-3.0** (`/LICENSE`). It replaces Apache-2.0 with the Commons Clause, which the project used
+from 2026-11-11. Why: the owner wants as many people as possible to take part (issues, pull requests, packaging, testing on
+other devices). The Commons Clause is not an open-source licence, which put off contributors and kept the project out of
+open-source directories. GPL-3.0 keeps the code free: anyone may use, change and share it, and anyone who distributes it or
+a modified version, including for a fee, must publish the full source under GPL-3.0, so there can be no closed,
+proprietary fork. The change was made while the owner was the only author, so no other contributor had to agree. This is
+a description of the choice, not legal advice.
 
-**No GPL code may be copied in.** Equalizer APO is GPL-2.0-or-later (checked in `docs/APO-PARITY.md`: licence text and
-per-file headers). Copied or closely translated GPL code would make the result a derivative work that would have to be
-GPL, which is incompatible with the Commons Clause. EQ Ape therefore only reads the config file format and re-implements
-the behaviour; the audit in `docs/APO-PARITY.md` records what was consulted and states that no code was copied.
-BlackHole and CamillaDSP are references only. Third-party dependencies (for example Sparkle, if adopted later, which
-has an MIT-style licence: UNVERIFIED here) must be compatible with the terms and listed in a notices file.
+**Code from other projects.** GPL-3.0-compatible code may be used, with its copyright and licence notices kept and its
+source named: GPL-3.0, GPL-2.0-or-later (Equalizer APO, checked in `docs/APO-PARITY.md`: licence text and per-file
+headers), LGPL, MIT, BSD, Apache-2.0. GPL-2.0-only and proprietary code may not. Code written before 2026-12-03
+re-implements Equalizer APO's behaviour and copies none of its code (`docs/APO-PARITY.md`). Third-party dependencies (for
+example Sparkle, if adopted later, which has an MIT-style licence: UNVERIFIED here) must be GPL-3.0-compatible and listed
+in a notices file.
 
 ## 10. Naming, trademark, privacy, README
 

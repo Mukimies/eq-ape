@@ -72,11 +72,11 @@ The first `AudioDeviceStart` on an aggregate device with a tap makes coreaudiod 
 
 ## Licence of contributions
 
-EQ Ape is Apache-2.0 with the Commons Clause (see `LICENSE`); it is source-available, not open source. By submitting a contribution you agree it is licensed under the same terms.
+EQ Ape is licensed under GPL-3.0 (see `LICENSE`). By submitting a contribution you agree that it is licensed under the same terms.
 
-## No GPL code
+## Code from other projects
 
-Do not copy or closely translate code from GPL-licensed projects, in particular Equalizer APO. EQ Ape only reads its config format and re-implements documented behaviour (`docs/APO-PARITY.md`). Do not add dependencies whose licences are incompatible with these terms.
+You may bring in code from other projects only if its licence is compatible with GPL-3.0: for example GPL-3.0, GPL-2.0-or-later (this includes Equalizer APO), LGPL, MIT, BSD or Apache-2.0. Code that is GPL-2.0-only or proprietary may not be used. Keep the original copyright and licence notices, and say in the pull request where the code came from. The same applies to new dependencies.
 
 ## Pull requests
 

@@ -7,7 +7,7 @@ EQ Ape's editor does what Equalizer APO's Configuration Editor does on Windows: 
 whole config and lets you change it while you listen. It edits the Equalizer APO text files themselves. Every change is
 written about 150 ms later, and the running engine reloads the file about 0.35 s after that. Equalizer APO was used only
 as a behavioural reference (its editor's screenshots and documentation). No code or assets were copied. Equalizer APO is
-GPL; EQ Ape is source-available under Apache-2.0 with the Commons Clause.
+GPL-2.0-or-later; EQ Ape is GPL-3.0 (Apache-2.0 with the Commons Clause when the editor was written).
 
 ![Editor, light](screenshots/editor-real-light.png)
 

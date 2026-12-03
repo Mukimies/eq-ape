@@ -4,6 +4,9 @@ All notable changes to EQ Ape are documented here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+### Changed
+- Licence changed from Apache-2.0 with the Commons Clause to GPL-3.0. EQ Ape is now free and open-source software.
+
 ## [0.1.0-beta.3] - 2026-11-14
 
 Third pre-release (ad-hoc signed, not notarized, Apple Silicon only, macOS 14.2+).

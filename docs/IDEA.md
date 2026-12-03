@@ -89,4 +89,4 @@ Then repeat on built-in speakers and one Bluetooth device before building anythi
 - How do taps behave with Bluetooth and AirPlay outputs?
 - Is the delay low enough, or does video need compensation?
 - Business side: as a paid app this is a small niche (HouseCurve, a comparable audio tool,
-  looks like side-project income at best). Free is the realistic framing; the project is released source-available (Apache-2.0 with the Commons Clause).
+  looks like side-project income at best). Free is the realistic framing; the project is released as free, open-source software (GPL-3.0; Apache-2.0 with the Commons Clause until 2026-12-03).

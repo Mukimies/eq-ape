@@ -120,8 +120,10 @@ For app-level instructions and notes see `docs/APP-NOTES.md`. Building does not 
 
 ## Licence
 
-EQ Ape is released under Apache-2.0 with the Commons Clause (see `LICENSE`). You may use it for free, including at work, and read, modify and share it; you may not sell it, or a product or service whose value derives substantially from it. Because of the Commons Clause this is **source-available** software, not open source as the term is defined by the Open Source Initiative.
+EQ Ape is free and open-source software under the GNU General Public License version 3 (GPL-3.0, see `LICENSE`). You may use, study, change and share it, including at work. If you distribute it or a modified version, you must do so under the same licence and make the full source code available.
+
+Copyright © 2026 Mukimies.
 
 ## Contributing
 
-Contributions are welcome: bug reports (please include macOS version, output device and what the permission state was), test results on other devices, and pull requests. By contributing you agree that your contribution is licensed under the same terms as the project (Apache-2.0 with the Commons Clause). Do not copy code from GPL-licensed projects such as Equalizer APO.
+Contributions are welcome: bug reports (please include macOS version, output device and what the permission state was), test results on other devices, and pull requests. See `CONTRIBUTING.md` for how to build, test and submit changes. By contributing you agree that your contribution is licensed under GPL-3.0.
