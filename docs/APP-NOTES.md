@@ -299,23 +299,23 @@ The procedure above was run with `build-dev/perm`. **Pass for audio capture.**
 - The meter is a peak over each read interval (headless 1 s, GUI 0.25 s). The clip count is cumulative across
   rebuilds for the whole run.
 
-## First run for the user (checklist)
+## First run (checklist)
 
 1. Build: from the repo root, `cd App && ./bundle.sh`. Optionally copy `build/EQ Ape.app` to /Applications.
-2. So that the two EQs do not stack, **first** stop the CamillaDSP service
-   (`launchctl bootout gui/$(id -u)/<label of that service>`) and set the macOS output to **Scarlett Solo USB**.
+2. If you already run another system-wide EQ (for example a virtual audio driver such as BlackHole feeding
+   CamillaDSP, or another EQ app), turn it off **first** so the two EQs do not stack, and set the macOS sound
+   output to the device you want to correct (your headphones, DAC or audio interface).
 3. Launch **EQ Ape.app** while you are at the computer. A slider icon appears in the menu bar.
-4. Choose "Choose Config File…" and pick `/path/to/config.txt`. This creates the Scarlett profile and
-   starts the engine.
-5. **Answer the permission prompt(s) promptly** (audio capture, possibly also Microphone). An unanswered prompt
-   blocks *all* new audio on the Mac until it is answered. If the menu says "audio start blocked", answer the
-   prompt and choose "Reload".
+4. Choose "Choose Config File…" and pick your Equalizer APO `config.txt`. This creates a profile for the current
+   output device and starts the engine.
+5. **Answer the permission prompt(s) promptly** (audio capture, and on devices with inputs possibly also
+   Microphone). An unanswered prompt blocks *all* new audio on the Mac until it is answered. If the menu says
+   "audio start blocked", answer the prompt and choose "Reload".
 6. Listening test for muting: play music quietly. Toggle "EQ Ape On" off and on. Off should sound like plain
    playback, on like the corrected sound, and you should **never** hear doubled, phasey or flanged sound (that
-   would mean the original is not muted). Watch "Level" and the clip indicator; the anti-clipping gain should read
-   about -9.41 dB (builds before 2026-11-12: -10.69 dB).
-7. Switch the output to MacBook speakers or headphones. It should show "no profile" and play unprocessed.
-   Switch back to the Scarlett and the EQ re-engages.
+   would mean the original is not muted). Watch "Level" and the clip indicator; the anti-clipping gain shown
+   depends on how much boost your config applies.
+7. Switch the output to a device with no profile (for example the built-in speakers). It should show "no profile"
+   and play unprocessed. Switch back and the EQ re-engages.
 8. Optional: toggle "Launch at Login".
-9. To return to the old chain: Quit EQ Ape, set the output to "BlackHole 2ch", and
-   `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/<label of that service>.plist`.
+9. To go back to your previous setup: quit EQ Ape, then turn your previous EQ back on and select its output device.
