@@ -67,6 +67,8 @@ if [ -n "${DEVELOPER_ID:-}" ]; then
 fi
 
 ln -s /Applications "$STAGE/Applications"
+# GPL-3.0: ship the licence text next to the app.
+cp "$HERE/../LICENSE" "$STAGE/LICENSE.txt"
 
 # Reproducibility: normalise file times to SOURCE_DATE_EPOCH when it is set (dist/release.sh sets it).
 if [ -n "${SOURCE_DATE_EPOCH:-}" ]; then

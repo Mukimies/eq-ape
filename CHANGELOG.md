@@ -4,8 +4,13 @@ All notable changes to EQ Ape are documented here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [0.1.0-beta.4] - 2026-12-03
+
+Fourth pre-release (ad-hoc signed, not notarized, Apple Silicon only, macOS 14.2+). Licence change only; no functional changes.
+
 ### Changed
 - Licence changed from Apache-2.0 with the Commons Clause to GPL-3.0. EQ Ape is now free and open-source software.
+- The app's copyright notice names the licence.
 
 ## [0.1.0-beta.3] - 2026-11-14
 
@@ -52,7 +57,8 @@ First public pre-release (ad-hoc signed, not notarized, Apple Silicon only, macO
 ### Known issues
 See `docs/releases/v0.1.0-beta.1.md`.
 
-[Unreleased]: https://github.com/Mukimies/eq-ape/compare/v0.1.0-beta.3...HEAD
+[Unreleased]: https://github.com/Mukimies/eq-ape/compare/v0.1.0-beta.4...HEAD
+[0.1.0-beta.4]: https://github.com/Mukimies/eq-ape/releases/tag/v0.1.0-beta.4
 [0.1.0-beta.3]: https://github.com/Mukimies/eq-ape/releases/tag/v0.1.0-beta.3
 [0.1.0-beta.2]: https://github.com/Mukimies/eq-ape/releases/tag/v0.1.0-beta.2
 [0.1.0-beta.1]: https://github.com/Mukimies/eq-ape/releases/tag/v0.1.0-beta.1
