@@ -232,9 +232,15 @@ final class EditorModel: ObservableObject {
             let useRight = plot.channelsDiffer && plot.peakRight.dB > plot.peakLeft.dB
             let pk = useRight ? plot.peakRight : plot.peakLeft
             let curve = useRight ? plot.right : plot.left
-            let shownFreq = max(ResponsePlot.minFreq, min(ResponsePlot.maxFreq, pk.freq))
-            d.peak = (shownFreq, plot.value(curve, at: shownFreq))
-            var label = String(format: "peak %+.1f dB at %@", pk.dB, GraphFormat.freq(pk.freq))
+            var label: String
+            if pk.dB <= 0 {
+                d.peak = nil
+                label = String(format: "no boost (max %+.1f dB)", pk.dB)
+            } else {
+                let shownFreq = max(ResponsePlot.minFreq, min(ResponsePlot.maxFreq, pk.freq))
+                d.peak = (shownFreq, plot.value(curve, at: shownFreq))
+                label = String(format: "peak %+.1f dB at %@", pk.dB, GraphFormat.freq(pk.freq))
+            }
             if plotOptions.headroomDB != nil { label += String(format: "  →  anti-clip %.2f dB", plot.antiClipDB) }
             d.peakLabel = label
         }
